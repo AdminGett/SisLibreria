@@ -17,15 +17,43 @@ namespace SisLibreria
 
         private void button1_Click(object sender, EventArgs e)
         {
-            VentaLibro ventaLibro = new VentaLibro();
-            ventaLibro.Show();
+            VentaLibro abiertoVenta = Application.OpenForms.OfType<VentaLibro>().FirstOrDefault();
+
+            if (abiertoVenta != null)
+            {
+                if (abiertoVenta.WindowState == FormWindowState.Maximized)
+                    abiertoVenta.WindowState = FormWindowState.Normal;
+
+                abiertoVenta.BringToFront();
+                abiertoVenta.Focus();
+            }
+            else
+            {
+                VentaLibro ventaLibro = new VentaLibro();
+                ventaLibro.Show();
+            }
+           
 
         }
 
         private void button2_Click(object sender, EventArgs e)
         {
-            Form1 inicio = new Form1();
-            inicio.Show();
+            Form1 abiertoFM1 = Application.OpenForms.OfType<Form1>().FirstOrDefault();
+
+            if (abiertoFM1 != null)
+            {
+                if (abiertoFM1.WindowState == FormWindowState.Maximized)
+                    abiertoFM1.WindowState = FormWindowState.Normal;
+
+                abiertoFM1.BringToFront();
+                abiertoFM1.Focus();
+            }
+            else
+            {
+                Form1 inicio = new Form1();
+                inicio.Show();
+            }
+           
 
             // this.Hide();
         }
@@ -37,8 +65,21 @@ namespace SisLibreria
 
         private void button3_Click(object sender, EventArgs e)
         {
-            EmergenteOpciones opciones = new EmergenteOpciones();
-            opciones.Show();
+            EmergenteOpciones abiertoOpciones = Application.OpenForms.OfType<EmergenteOpciones>().FirstOrDefault();
+
+            if (abiertoOpciones != null)
+            {
+                if (abiertoOpciones.WindowState == FormWindowState.Maximized)
+                    abiertoOpciones.WindowState = FormWindowState.Normal;
+
+                abiertoOpciones.BringToFront();
+                abiertoOpciones.Focus();
+            }
+            else
+            {
+                EmergenteOpciones opciones = new EmergenteOpciones();
+                opciones.Show();
+            }
         }
     }
 }

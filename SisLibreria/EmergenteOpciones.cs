@@ -30,8 +30,23 @@ namespace SisLibreria
 
         private void btnVenta_Click(object sender, EventArgs e)
         {
-            RegistroLibro NewLibro = new RegistroLibro();
-            NewLibro.Show();
+            RegistroLibro formAbierto = Application.OpenForms.OfType<RegistroLibro>().FirstOrDefault();
+
+            if (formAbierto != null)
+            {
+                if (formAbierto.WindowState == FormWindowState.Minimized)
+                    formAbierto.WindowState = FormWindowState.Normal;
+
+                formAbierto.BringToFront();
+                formAbierto.Focus();
+            }
+            else
+            {
+                RegistroLibro newLibro = new RegistroLibro();
+                newLibro.Show();
+            }
+            //RegistroLibro NewLibro = new RegistroLibro();
+            //NewLibro.Show();
 
             this.DialogResult = DialogResult.OK;
             this.Close();
@@ -56,8 +71,43 @@ namespace SisLibreria
         {
             NuevoGenero Genero = new NuevoGenero();
             Genero.Show();
-            
+
             DialogResult = DialogResult.OK;
+            this.Close();
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnSistema_Click(object sender, EventArgs e)
+        {
+            Configuraciones sistemas = new Configuraciones();
+            sistemas.Show();
+
+            this.DialogResult = DialogResult.OK;
+            this.Close();
+        }
+
+        private void btnActualizarLibro_Click(object sender, EventArgs e)
+        {
+            ActualizarLibros abiertoActualizar = Application.OpenForms.OfType<ActualizarLibros>().FirstOrDefault();
+
+            if (abiertoActualizar != null)
+            {
+                if (abiertoActualizar.WindowState == FormWindowState.Maximized)
+                    abiertoActualizar.WindowState = FormWindowState.Normal;
+
+                abiertoActualizar.BringToFront();
+                abiertoActualizar.Focus();
+            }
+            else
+            {
+                ActualizarLibros ActualizarLibro = new ActualizarLibros();
+                ActualizarLibro.Show();
+            }
+            this.DialogResult = DialogResult.OK;
             this.Close();
         }
     }

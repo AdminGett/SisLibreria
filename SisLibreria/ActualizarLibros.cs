@@ -8,21 +8,17 @@ using System.Windows.Forms;
 
 namespace SisLibreria
 {
-    public partial class ActualizacionAutor : Form
+    public partial class ActualizarLibros : Form
     {
-        public ActualizacionAutor()
+        public ActualizarLibros()
         {
             InitializeComponent();
         }
 
-        private void btnActualizarAutor_Click(object sender, EventArgs e)
+        private void btnCerrar_Click(object sender, EventArgs e)
         {
-
-        }
-
-        private void button1_Click(object sender, EventArgs e)
-        {
-
+            this.DialogResult = DialogResult.OK;
+            this.Close();
         }
     }
 }

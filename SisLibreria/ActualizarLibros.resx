@@ -117,4 +117,19 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="btnBuscarLibro.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        dAAAAHQBMYXlgQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAHTSURBVDhPY4AB
+        BwcHDgtHj0ILB49TQPoLEH8G4qMWTp6ZxsbGrFBl2IGNi4uchaPnZaCG/1ZOnv+DYpL/B0Yl/rcEskFi
+        QHzS3NlZHKocFUBshmiuaOj4f/Hm/f8v338B4zPX7vwvqGwAG2Lu4HEsNDSUGaoNAYCShSAFlY2d/999
+        /vb/379//2EAxHz98ev/3LJaiEscPOKh2hDA0tHjNMjZdx4+g2rDBOev3QIbAFS7E6oNAYASX0Jik///
+        RbIZHfz68/e/e0A4yJDHUG0IABT8FByVAFWKG7j5hYIMeADVhgCgwAGF9tNnz6FKMcGNW7dhXtgC1YYA
+        oHgGSZZWN2D1xu/fv/9n5JdAAtE3JAWqDQFAiQQoeRKkoKii9v/d+w+gWiE2wzRbRSb8d5m36HLo7lX8
+        UK0IAEokIK+AbQFij4AwmJ/hmh2nzvnvv3Hl/5Ada05gNQSUSEDxbO7osQOo6QkQPwJ6b7Old1Cyy7yF
+        l6GaoXjtmagtSwWhWgmD6G1L+EJ3rjkOMyB8x6r/m/cnPFu7N1keqoQwgBkC0nz0QOD/n0fV/l8+5PoS
+        Kk0cABmyZX/8E5BmEP5wRO8fVIp4sHlvhjTI5g9Hdf/tPRC+HgBFmpx+49mCQQAAAABJRU5ErkJggg==
+</value>
+  </data>
 </root>
