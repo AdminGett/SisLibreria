@@ -104,6 +104,21 @@
             btnActualizarLibro.UseVisualStyleBackColor = false;
             btnActualizarLibro.Click += btnActualizarLibro_Click;
             // 
+            // btnSistema
+            // 
+            btnSistema.BackColor = Color.FromArgb(84, 122, 169);
+            btnSistema.FlatStyle = FlatStyle.Flat;
+            btnSistema.Font = new Font("Franklin Gothic Medium", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnSistema.ForeColor = Color.White;
+            btnSistema.Location = new Point(273, 175);
+            btnSistema.Name = "btnSistema";
+            btnSistema.Size = new Size(139, 31);
+            btnSistema.TabIndex = 10;
+            btnSistema.TabStop = false;
+            btnSistema.Text = "Configurariones";
+            btnSistema.UseVisualStyleBackColor = false;
+            btnSistema.Click += btnSistema_Click;
+            // 
             // panel2
             // 
             panel2.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
